@@ -1,0 +1,48 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+logs/
+*.log
+.pytest_cache/
+
+# Snapshots and generated outputs
+snapshots/
+
+# Model files (large binaries)
+*.pt
+models/
+
+# ngrok binary folder
+ngrok-v3-stable-windows-amd64/
+
+# Secrets and environment
+.env
+secrets.json
+
+# Temporary / misc
+tempCodeRunnerFile.py
+*.tmp
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
